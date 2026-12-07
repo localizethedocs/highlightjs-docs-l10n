@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: highlight.js latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-13 13:47+0000\n"
+"POT-Creation-Date: 2026-12-07 22:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1212,6 +1212,18 @@ msgid "isbl"
 msgstr ""
 
 #: ../../../supported-languages.md:0
+msgid "Jai"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid "jai"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid "[highlightjs-jai](https://github.com/highlightjs/highlightjs-jai)"
+msgstr ""
+
+#: ../../../supported-languages.md:0
 msgid "Jaiva"
 msgstr ""
 
@@ -1293,6 +1305,18 @@ msgstr ""
 
 #: ../../../supported-languages.md:0
 msgid "julia-repl, jldoctest"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid "Just"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid "just, justfile"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid "[highlightjs-just](https://github.com/jvacek/highlightjs-just)"
 msgstr ""
 
 #: ../../../supported-languages.md:0
@@ -1787,6 +1811,19 @@ msgid "nix, nixos"
 msgstr ""
 
 #: ../../../supported-languages.md:0
+msgid "NLP++"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid "nlpplus, nlp (and more)"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid ""
+"[highlightjs-nlpplus](https://github.com/VisualText/highlightjs-nlpplus)"
+msgstr ""
+
+#: ../../../supported-languages.md:0
 msgid "Node REPL"
 msgstr ""
 
@@ -1977,6 +2014,18 @@ msgstr ""
 
 #: ../../../supported-languages.md:0
 msgid "plaintext, txt, text"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid "Plumlang"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid "plum"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid "[highlightjs-plum](https://github.com/plumlang/highlightjs-plum)"
 msgstr ""
 
 #: ../../../supported-languages.md:0
@@ -2705,6 +2754,18 @@ msgid "typescript, ts, tsx, mts, cts"
 msgstr ""
 
 #: ../../../supported-languages.md:0
+msgid "Typst"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid "typst"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid "[highlightjs-typst](https://github.com/fabeat/highlight-typst)"
+msgstr ""
+
+#: ../../../supported-languages.md:0
 msgid "Unicorn Rails log"
 msgstr ""
 
@@ -2988,15 +3049,15 @@ msgstr ""
 msgid "[highlightjs-zig](https://github.com/fwx5618177/highlightjs-zig)"
 msgstr ""
 
-#: ../../../supported-languages.md:317
+#: ../../../supported-languages.md:322
 msgid "<!-- LANGLIST_END -->\n"
 msgstr ""
 
-#: ../../../supported-languages.md:319
+#: ../../../supported-languages.md:324
 msgid "The following languages are included in the \"common\" subset:"
 msgstr ""
 
-#: ../../../supported-languages.md:321
+#: ../../../supported-languages.md:326
 msgid ""
 "Bash, C, C++, C#, CSS, Diff, Go, GraphQL, HTML (XML), Ini (TOML), Java, "
 "JavaScript, JSON, Kotlin, Less, Lua, Makefile, Markdown, Objective C, Perl, "
@@ -3004,15 +3065,15 @@ msgid ""
 "TypeScript, VB.Net, WASM, YAML"
 msgstr ""
 
-#: ../../../supported-languages.md:323
+#: ../../../supported-languages.md:328
 msgid "<!-- document it until we can fix it -->\n"
 msgstr ""
 
-#: ../../../supported-languages.md:324
+#: ../../../supported-languages.md:329
 msgid "Alias Overlap"
 msgstr ""
 
-#: ../../../supported-languages.md:326
+#: ../../../supported-languages.md:331
 msgid ""
 "If you are using either of these languages at the same time please be sure "
 "to use the full name and not the alias to avoid any ambiguity."

@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-11-11 08:49:44 +0000",
-      "hash" : "35f98874f935d3e4b98dbbbef9895c5fbc7d9b4c",
-      "title" : "enh(go) add min, max, and clear built-in functions (Go 1.21) (#4528)"
+      "date" : "2026-12-07 02:53:49 -0500",
+      "hash" : "f4e40ed8262dc26baf81a36d9baafd3731dc964a",
+      "title" : "fix(css, less, scss, stylus) keep escaped characters in selector names (#4513)"
     }
   },
   "type" : "branch",

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: highlight.js latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-13 13:47+0000\n"
+"POT-Creation-Date: 2026-12-07 22:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -27,15 +27,16 @@ msgstr ""
 
 #: ../../../language-contribution.rst:7
 msgid ""
-"*Sadly, due to lack of maintainer time we no longer merge new languages "
+"*Sadly, due to lack of maintainer time we no longer merge new language "
 "grammars into the core library.* Instead, the project works by encouraging "
 "3rd party language grammar development by willing contributors ready to help "
-"and maintain them. We're also happy to host those 3rd party language "
-"grammars at the ``highlightjs`` GitHub organization. Or you're welcome to "
-"host yourself - we're always happy to link to new language grammars."
+"and maintain them. Contributors host these grammars themselves or with their "
+"language community; we no longer host new 3rd party grammar repositories in "
+"the ``highlightjs`` organization. Once a grammar is ready, we're happy to "
+"link to it in ``SUPPORTED_LANGUAGES.md``."
 msgstr ""
 
-#: ../../../language-contribution.rst:14
+#: ../../../language-contribution.rst:15
 msgid ""
 "We also make it easy to build, maintain, and distribute 3rd party grammar "
 "modules so that Highlight.js can always be easily extended with new "
@@ -43,7 +44,7 @@ msgid ""
 "just adding a single line of code to their JavaScript or build system."
 msgstr ""
 
-#: ../../../language-contribution.rst:19
+#: ../../../language-contribution.rst:20
 msgid ""
 "We'd love to have your grammar as a 3rd party language module if you'd be "
 "willing to maintain it over time.  It's easy to develop and publish a 3rd "
@@ -52,22 +53,22 @@ msgid ""
 "pretty much just move your files into a new project folder)"
 msgstr ""
 
-#: ../../../language-contribution.rst:27
+#: ../../../language-contribution.rst:28
 msgid "2. Read extra/3RD_PARTY_QUICK_START.md"
 msgstr ""
 
-#: ../../../language-contribution.rst:29
+#: ../../../language-contribution.rst:30
 msgid ""
 "Next, read ``extra/3RD_PARTY_QUICK_START.md``.  This should provide you with "
 "a very high-level overview of the steps for creating a third-party language "
 "grammar for Highlight.js."
 msgstr ""
 
-#: ../../../language-contribution.rst:35
+#: ../../../language-contribution.rst:36
 msgid "3. Create a language grammar definition file"
 msgstr ""
 
-#: ../../../language-contribution.rst:37
+#: ../../../language-contribution.rst:38
 msgid ""
 "The file defines a function accepting a reference to the library and "
 "returning a language object. The library parameter (``hljs``) is useful to "
@@ -76,7 +77,7 @@ msgid ""
 "process and details differ for different build targets."
 msgstr ""
 
-#: ../../../language-contribution.rst:44
+#: ../../../language-contribution.rst:45
 msgid ""
 "export default function(hljs) {\n"
 "  return {\n"
@@ -87,25 +88,25 @@ msgid ""
 "}"
 msgstr ""
 
-#: ../../../language-contribution.rst:52
+#: ../../../language-contribution.rst:53
 msgid ""
 "The name of the file is used as a short language identifier and should be "
 "usable as a class name in HTML and CSS.  Typically you'll place this file in "
 "your new grammar repository under ``my_new_grammar/src/languages/``."
 msgstr ""
 
-#: ../../../language-contribution.rst:58
+#: ../../../language-contribution.rst:59
 msgid "4. Add language metadata"
 msgstr ""
 
-#: ../../../language-contribution.rst:60
+#: ../../../language-contribution.rst:61
 msgid ""
 "At the top of the file there is a specially formatted comment with meta data "
 "processed by a build system. Meta data format is simply key-value pairs each "
 "occupying its own line:"
 msgstr ""
 
-#: ../../../language-contribution.rst:65
+#: ../../../language-contribution.rst:66
 msgid ""
 "/*\n"
 "Language: Superlanguage\n"
@@ -117,13 +118,13 @@ msgid ""
 "*/"
 msgstr ""
 
-#: ../../../language-contribution.rst:74
+#: ../../../language-contribution.rst:75
 msgid ""
 "``Language`` — the only required header giving a human-readable language "
 "name."
 msgstr ""
 
-#: ../../../language-contribution.rst:76
+#: ../../../language-contribution.rst:77
 msgid ""
 "``Requires`` — a list of other language files required for this language to "
 "work. This make it possible to describe languages that extend definitions of "
@@ -132,72 +133,66 @@ msgid ""
 "``LANGUAGES`` object."
 msgstr ""
 
-#: ../../../language-contribution.rst:82
+#: ../../../language-contribution.rst:83
 msgid "The meaning of the other headers should be pretty obvious."
 msgstr ""
 
-#: ../../../language-contribution.rst:86
+#: ../../../language-contribution.rst:87
 msgid "5. Create a code example"
 msgstr ""
 
-#: ../../../language-contribution.rst:88
+#: ../../../language-contribution.rst:89
 msgid ""
 "The code example is used both to test language detection and for the demo "
 "page on https://highlightjs.org/. Put it in ``test/detect/<language>/"
 "default.txt``."
 msgstr ""
 
-#: ../../../language-contribution.rst:91
+#: ../../../language-contribution.rst:92
 msgid ""
 "Take inspiration from other languages in ``test/detect/`` and "
 "read :ref:`testing instructions <basic-testing>` for more details."
 msgstr ""
 
-#: ../../../language-contribution.rst:96
+#: ../../../language-contribution.rst:97
 msgid "6. Write a class reference if your class uses custom classes"
 msgstr ""
 
-#: ../../../language-contribution.rst:98
+#: ../../../language-contribution.rst:99
 msgid ""
 "A class reference document should typically be placed at the root of your "
 "language repository: ``css-class-reference.md``"
 msgstr ""
 
-#: ../../../language-contribution.rst:101
+#: ../../../language-contribution.rst:102
 msgid ""
 "Describe shortly names of all meaningful modes used in your language "
 "definition."
 msgstr ""
 
-#: ../../../language-contribution.rst:103
+#: ../../../language-contribution.rst:104
 msgid ""
 "Note: If you use custom classes please be aware that all the build-in themes "
 "are not going to support your custom classes and you should likely also "
 "distribute your own custom theme."
 msgstr ""
 
-#: ../../../language-contribution.rst:109
-msgid "7. Request a repository at the ``highlightjs`` organization"
+#: ../../../language-contribution.rst:110
+msgid "7. Host your repository"
 msgstr ""
 
-#: ../../../language-contribution.rst:111
+#: ../../../language-contribution.rst:112
 msgid ""
-"*This is optional.* Of course you are free to host your repository anywhere "
-"you would like."
+"Host your grammar repository yourself or with your language community. We no "
+"longer host new 3rd party grammar repositories in the ``highlightjs`` "
+"organization."
 msgstr ""
 
-#: ../../../language-contribution.rst:114
-msgid ""
-"Request a new 3rd party grammar repository hosted in highlightjs with Issue "
-"Type `**Issue: Request a new 3rd party grammar repository** <https://"
-"github.com/highlightjs/highlight.js/issues/new/choose>`_"
-msgstr ""
-
-#: ../../../language-contribution.rst:119
+#: ../../../language-contribution.rst:117
 msgid "8. Create a pull request"
 msgstr ""
 
-#: ../../../language-contribution.rst:121
+#: ../../../language-contribution.rst:119
 msgid ""
 "Submit a PR to add your language to `SUPPORTED_LANGUAGES.md <https://"
 "github.com/highlightjs/highlight.js/blob/main/SUPPORTED_LANGUAGES.md>`_."
