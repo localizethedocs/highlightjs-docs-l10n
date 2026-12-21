@@ -87,7 +87,7 @@ msgstr "連結"
 
 #: ../../../index.rst:11
 msgid "Highlight.js"
-msgstr ""
+msgstr "Highlight.js"
 
 #: ../../../index.rst:15
 msgid ""
