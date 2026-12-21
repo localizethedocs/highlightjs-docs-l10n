@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: highlight.js latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-13 13:47+0000\n"
+"POT-Creation-Date: 2026-12-21 17:49+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -102,56 +102,85 @@ msgid "Follow the simple guidance provided to fix any issues."
 msgstr ""
 
 #: ../../../theme-guide.rst:57
-msgid "Theming dos and don'ts"
+msgid "Comment styling checklist"
 msgstr ""
 
 #: ../../../theme-guide.rst:59
-msgid "Don't use:"
-msgstr ""
-
-#: ../../../theme-guide.rst:61
-msgid "non-standard borders/margin/paddings for the root container ``.hljs``"
+msgid ""
+"Start with ``.hljs-comment`` for the whole comment. A documentation comment "
+"can contain a nested ``.hljs-doctag`` span, but the surrounding text is "
+"still part of ``.hljs-comment``."
 msgstr ""
 
 #: ../../../theme-guide.rst:62
+msgid ""
+"Decide whether documentation markup such as ``@param`` should inherit the "
+"comment style or get a distinct style. To distinguish it only inside "
+"comments, use ``.hljs-comment .hljs-doctag``. Without a separate rule, the "
+"tag inherits the comment's color."
+msgstr ""
+
+#: ../../../theme-guide.rst:66
+msgid ""
+"Preview a plain comment and a documentation comment in more than one "
+"language against the theme's background. For example, try ``/** @param name "
+"User name. */`` in Java and ``/** @param {string} name - User name. */`` in "
+"JavaScript. Both mark ``@param`` as a doctag. JavaScript also marks "
+"``string`` and ``name`` with separate scopes, so check that your theme keeps "
+"those readable too."
+msgstr ""
+
+#: ../../../theme-guide.rst:74
+msgid "Theming dos and don'ts"
+msgstr ""
+
+#: ../../../theme-guide.rst:76
+msgid "Don't use:"
+msgstr ""
+
+#: ../../../theme-guide.rst:78
+msgid "non-standard borders/margin/paddings for the root container ``.hljs``"
+msgstr ""
+
+#: ../../../theme-guide.rst:79
 msgid "specific font faces"
 msgstr ""
 
-#: ../../../theme-guide.rst:63
+#: ../../../theme-guide.rst:80
 msgid ""
 "font size, line height and anything that affects position and size of "
 "characters within the container"
 msgstr ""
 
-#: ../../../theme-guide.rst:66
+#: ../../../theme-guide.rst:83
 msgid "Okay to use:"
 msgstr ""
 
-#: ../../../theme-guide.rst:68
+#: ../../../theme-guide.rst:85
 msgid "colors (obviously!)"
 msgstr ""
 
-#: ../../../theme-guide.rst:69
+#: ../../../theme-guide.rst:86
 msgid "italic, bold, underlining, etc."
 msgstr ""
 
-#: ../../../theme-guide.rst:70
+#: ../../../theme-guide.rst:87
 msgid "image backgrounds"
 msgstr ""
 
-#: ../../../theme-guide.rst:72
+#: ../../../theme-guide.rst:89
 msgid ""
 "These may seem arbitrary at first but it's what has shown to make sense in "
 "practice."
 msgstr ""
 
-#: ../../../theme-guide.rst:75
+#: ../../../theme-guide.rst:92
 msgid ""
 "There's also a common set of rules that *must* to be defined for the root "
 "container verbatim:"
 msgstr ""
 
-#: ../../../theme-guide.rst:80
+#: ../../../theme-guide.rst:97
 msgid ""
 ".hljs {\n"
 "  display: block;\n"
@@ -160,24 +189,24 @@ msgid ""
 "}"
 msgstr ""
 
-#: ../../../theme-guide.rst:86
+#: ../../../theme-guide.rst:103
 msgid ""
 "If your theme lives within the core project you do not need to add these "
 "rules by hand as they are added by default during the build process."
 msgstr ""
 
-#: ../../../theme-guide.rst:91
+#: ../../../theme-guide.rst:108
 msgid "``.subst``"
 msgstr ""
 
-#: ../../../theme-guide.rst:93
+#: ../../../theme-guide.rst:110
 msgid ""
 "One important caveat: don't forget to style ``.subst``. It's used for parsed "
 "sections within strings and almost always should be reset to the default "
 "color:"
 msgstr ""
 
-#: ../../../theme-guide.rst:98
+#: ../../../theme-guide.rst:115
 msgid ""
 ".hljs,\n"
 ".hljs-subst {\n"
@@ -185,17 +214,17 @@ msgid ""
 "}"
 msgstr ""
 
-#: ../../../theme-guide.rst:105
+#: ../../../theme-guide.rst:122
 msgid "Contributing"
 msgstr ""
 
-#: ../../../theme-guide.rst:107
+#: ../../../theme-guide.rst:124
 msgid ""
 "You should include a comment at the top of the CSS file with attribution and "
 "other meta data if necessary. The format is free:"
 msgstr ""
 
-#: ../../../theme-guide.rst:112
+#: ../../../theme-guide.rst:129
 msgid ""
 "/*\n"
 "\n"
@@ -204,6 +233,6 @@ msgid ""
 "*/"
 msgstr ""
 
-#: ../../../theme-guide.rst:118
+#: ../../../theme-guide.rst:135
 msgid "Send your contribution as a pull request on GitHub."
 msgstr ""

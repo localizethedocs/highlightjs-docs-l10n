@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: highlight.js latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-10 09:35+0000\n"
+"POT-Creation-Date: 2026-12-21 17:49+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -50,35 +50,37 @@ msgstr ""
 
 #: ../../../plugin-api.rst:27
 msgid ""
-"This approach is useful for more complex plugins that need to deal with "
-"configuration options or managing state.  Highlight.js will instantiate a "
-"single instance of your class and execute it's callbacks as necessary."
+"This approach is useful for plugins that need configuration or state. Pass "
+"an instance to ``addPlugin``; Highlight.js calls the plugin's methods on "
+"that instance."
 msgstr ""
 
-#: ../../../plugin-api.rst:34
+#: ../../../plugin-api.rst:33
 msgid ""
 "class DataLanguagePlugin {\n"
 "  constructor(options) {\n"
-"    self.prefix = options.dataPrefix;\n"
+"    this.prefix = options.dataPrefix;\n"
 "  }\n"
 "\n"
-"  'after:highlightElement'({ el, result, text }) {\n"
-"    // ...\n"
+"  'after:highlightElement'({ el, result }) {\n"
+"    if (result.language) {\n"
+"      el.setAttribute(`data-${this.prefix}-language`, result.language);\n"
+"    }\n"
 "  }\n"
 "}\n"
 "\n"
 "hljs.addPlugin(new DataLanguagePlugin({ dataPrefix: 'hljs' }));"
 msgstr ""
 
-#: ../../../plugin-api.rst:47
+#: ../../../plugin-api.rst:48
 msgid "Function Based Plugins"
 msgstr ""
 
-#: ../../../plugin-api.rst:49
+#: ../../../plugin-api.rst:50
 msgid "This approach is best for simpler plugins."
 msgstr ""
 
-#: ../../../plugin-api.rst:53
+#: ../../../plugin-api.rst:54
 msgid ""
 "hljs.addPlugin({\n"
 "  'after:highlightElement': ({ el, result }) => {\n"
@@ -88,35 +90,35 @@ msgid ""
 "});"
 msgstr ""
 
-#: ../../../plugin-api.rst:62
+#: ../../../plugin-api.rst:63
 msgid "before:highlight"
 msgstr ""
 
-#: ../../../plugin-api.rst:64
+#: ../../../plugin-api.rst:65
 msgid "``before:highlight({code, language})``"
 msgstr ""
 
-#: ../../../plugin-api.rst:66
+#: ../../../plugin-api.rst:67
 msgid "This callback function is passed a context object with two keys:"
 msgstr ""
 
-#: ../../../plugin-api.rst:68
+#: ../../../plugin-api.rst:69
 msgid "code"
 msgstr ""
 
-#: ../../../plugin-api.rst:69
+#: ../../../plugin-api.rst:70
 msgid "The code to be highlighted."
 msgstr ""
 
-#: ../../../plugin-api.rst:71 ../../../plugin-api.rst:135
+#: ../../../plugin-api.rst:72 ../../../plugin-api.rst:136
 msgid "language"
 msgstr ""
 
-#: ../../../plugin-api.rst:72
+#: ../../../plugin-api.rst:73
 msgid "The language grammar that should be used for highlighting."
 msgstr ""
 
-#: ../../../plugin-api.rst:74
+#: ../../../plugin-api.rst:75
 msgid ""
 "Your plugin may modify either value and those new values will be used as "
 "input to the highlighting engine.  If you add a ``result`` key to the object "
@@ -124,7 +126,7 @@ msgid ""
 "highlighting code will never even be called."
 msgstr ""
 
-#: ../../../plugin-api.rst:79
+#: ../../../plugin-api.rst:80
 msgid ""
 "If you're plugin plans to make its own recursive calls to ``highlight`` "
 "you'll need to manually handle this. Each time ``highlight`` is called your "
@@ -134,100 +136,104 @@ msgid ""
 "``highlight`` and not on any internal calls your plugin itself is making."
 msgstr ""
 
-#: ../../../plugin-api.rst:86 ../../../plugin-api.rst:100
+#: ../../../plugin-api.rst:87 ../../../plugin-api.rst:101
 msgid ""
 "Note: This callback does not fire from highlighting resulting from auto-"
 "language detection."
 msgstr ""
 
-#: ../../../plugin-api.rst:88 ../../../plugin-api.rst:102
-#: ../../../plugin-api.rst:122 ../../../plugin-api.rst:138
+#: ../../../plugin-api.rst:89 ../../../plugin-api.rst:103
+#: ../../../plugin-api.rst:123 ../../../plugin-api.rst:139
 msgid "It returns nothing."
 msgstr ""
 
-#: ../../../plugin-api.rst:92
+#: ../../../plugin-api.rst:93
 msgid "after:highlight"
 msgstr ""
 
-#: ../../../plugin-api.rst:94
+#: ../../../plugin-api.rst:95
 msgid "``after:highlight(result)``"
 msgstr ""
 
-#: ../../../plugin-api.rst:96
+#: ../../../plugin-api.rst:97
 msgid ""
 "This callback function is passed the ``result`` object after highlighting is "
 "complete. Your plugin may make any changes it desires to the result object "
 "and that will be the final return value of the initial call to ``highlight``."
 msgstr ""
 
-#: ../../../plugin-api.rst:107
+#: ../../../plugin-api.rst:108
 msgid "after:highlightElement"
 msgstr ""
 
-#: ../../../plugin-api.rst:109
+#: ../../../plugin-api.rst:110
 msgid "``after:highlightElement({el, result, text})``"
 msgstr ""
 
-#: ../../../plugin-api.rst:111 ../../../plugin-api.rst:130
-msgid "This callback function is passed an object with two keys:"
+#: ../../../plugin-api.rst:112
+msgid "This callback function is passed an object with three keys:"
 msgstr ""
 
-#: ../../../plugin-api.rst:113 ../../../plugin-api.rst:132
+#: ../../../plugin-api.rst:114 ../../../plugin-api.rst:133
 msgid "el"
 msgstr ""
 
-#: ../../../plugin-api.rst:114
+#: ../../../plugin-api.rst:115
 msgid "The HTML element that's been highlighted."
 msgstr ""
 
-#: ../../../plugin-api.rst:116
+#: ../../../plugin-api.rst:117
 msgid "result"
 msgstr ""
 
-#: ../../../plugin-api.rst:117
+#: ../../../plugin-api.rst:118
 msgid "The result object returned by `highlight` or `highlightAuto`."
 msgstr ""
 
-#: ../../../plugin-api.rst:119
+#: ../../../plugin-api.rst:120
 msgid "text"
 msgstr ""
 
-#: ../../../plugin-api.rst:120
+#: ../../../plugin-api.rst:121
 msgid "The raw text that was to be highlighted."
 msgstr ""
 
-#: ../../../plugin-api.rst:126
+#: ../../../plugin-api.rst:127
 msgid "before:highlightElement"
 msgstr ""
 
-#: ../../../plugin-api.rst:128
+#: ../../../plugin-api.rst:129
 msgid "``before:highlightElement({el, language})``"
 msgstr ""
 
-#: ../../../plugin-api.rst:133
+#: ../../../plugin-api.rst:131
+msgid "This callback function is passed an object with two keys:"
+msgstr ""
+
+#: ../../../plugin-api.rst:134
 msgid "The HTML element that will be highlighted."
 msgstr ""
 
-#: ../../../plugin-api.rst:136
+#: ../../../plugin-api.rst:137
 msgid "The language determined from the class attribute (or undefined)."
 msgstr ""
 
-#: ../../../plugin-api.rst:141
+#: ../../../plugin-api.rst:142
 msgid "Deprecated"
 msgstr ""
 
-#: ../../../plugin-api.rst:144
+#: ../../../plugin-api.rst:145
 msgid "after:highlightBlock"
 msgstr ""
 
-#: ../../../plugin-api.rst:146
+#: ../../../plugin-api.rst:147
 msgid "Please use ``after:highlightElement``."
 msgstr ""
 
-#: ../../../plugin-api.rst:149
+#: ../../../plugin-api.rst:150
 msgid "before:highlightBlock"
 msgstr ""
 
-#: ../../../plugin-api.rst:151
+#: ../../../plugin-api.rst:152
 msgid "Please use ``before:highlightElement``."
 msgstr ""
