@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: highlight.js latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-10 09:35+0000\n"
+"POT-Creation-Date: 2026-12-21 17:49+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -91,7 +91,7 @@ msgstr ""
 msgid "number, including units and modifiers, if any."
 msgstr ""
 
-#: ../../../css-classes-reference.rst:37 ../../../css-classes-reference.rst:195
+#: ../../../css-classes-reference.rst:37 ../../../css-classes-reference.rst:204
 msgid "operator"
 msgstr ""
 
@@ -99,7 +99,7 @@ msgstr ""
 msgid "operators: ``+``, ``-``, ``>>``, ``|``, ``==``"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:39 ../../../css-classes-reference.rst:196
+#: ../../../css-classes-reference.rst:39 ../../../css-classes-reference.rst:205
 msgid "punctuation"
 msgstr ""
 
@@ -109,7 +109,7 @@ msgid ""
 "etc.)"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:42 ../../../css-classes-reference.rst:197
+#: ../../../css-classes-reference.rst:42 ../../../css-classes-reference.rst:206
 msgid "property"
 msgstr ""
 
@@ -286,214 +286,248 @@ msgid "REPL or shell prompts or similar"
 msgstr ""
 
 #: ../../../css-classes-reference.rst:89
-msgid "meta keyword"
+msgid "meta.shebang"
 msgstr ""
 
 #: ../../../css-classes-reference.rst:89
-msgid "a keyword inside a meta block (note this is nested, not subscoped)"
+msgid "script interpreter shebang lines (e.g. ``#!/usr/bin/env``)"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:92
-msgid "meta string"
+#: ../../../css-classes-reference.rst:91
+msgid "meta.preprocessor"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:92
-msgid "a string inside a meta block (note this is nested, not subscoped)"
+#: ../../../css-classes-reference.rst:91
+msgid "preprocessor directives, pragmas, compiler directives"
+msgstr ""
+
+#: ../../../css-classes-reference.rst:93
+msgid "meta.annotation"
+msgstr ""
+
+#: ../../../css-classes-reference.rst:93
+msgid "annotations, attributes, decorators, tags"
 msgstr ""
 
 #: ../../../css-classes-reference.rst:95
+msgid "meta.processing"
+msgstr ""
+
+#: ../../../css-classes-reference.rst:95
+msgid ""
+"document declarations, processing instructions, open/close processing tags "
+"(e.g. ``<!DOCTYPE>``, ``<?php``)"
+msgstr ""
+
+#: ../../../css-classes-reference.rst:98
+msgid "meta keyword"
+msgstr ""
+
+#: ../../../css-classes-reference.rst:98
+msgid "a keyword inside a meta block (note this is nested, not subscoped)"
+msgstr ""
+
+#: ../../../css-classes-reference.rst:101
+msgid "meta string"
+msgstr ""
+
+#: ../../../css-classes-reference.rst:101
+msgid "a string inside a meta block (note this is nested, not subscoped)"
+msgstr ""
+
+#: ../../../css-classes-reference.rst:104
 msgid "**Tags, attributes, configs**"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:97
+#: ../../../css-classes-reference.rst:106
 msgid "section"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:97
+#: ../../../css-classes-reference.rst:106
 msgid "heading of a section in a config file, heading in text markup"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:100
+#: ../../../css-classes-reference.rst:109
 msgid "tag"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:100
+#: ../../../css-classes-reference.rst:109
 msgid "XML/HTML tag"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:102
+#: ../../../css-classes-reference.rst:111
 msgid "name"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:102
+#: ../../../css-classes-reference.rst:111
 msgid "name of an XML tag, the first word in an s-expression"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:105
+#: ../../../css-classes-reference.rst:114
 msgid "attr"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:105
+#: ../../../css-classes-reference.rst:114
 msgid ""
 "name of an attribute with no language defined semantics (keys in JSON, "
 "setting names in .ini), also sub-attribute within another highlighted "
 "object, like XML tag"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:110
+#: ../../../css-classes-reference.rst:119
 msgid "attribute"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:110
+#: ../../../css-classes-reference.rst:119
 msgid ""
 "name of an attribute followed by a structured value part, like CSS properties"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:113
+#: ../../../css-classes-reference.rst:122
 msgid "**Text Markup**"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:115
+#: ../../../css-classes-reference.rst:124
 msgid "bullet"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:115
+#: ../../../css-classes-reference.rst:124
 msgid "list item bullet"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:117
+#: ../../../css-classes-reference.rst:126
 msgid "code"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:117
+#: ../../../css-classes-reference.rst:126
 msgid "code block"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:119
+#: ../../../css-classes-reference.rst:128
 msgid "emphasis"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:121
+#: ../../../css-classes-reference.rst:130
 msgid "strong"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:121
+#: ../../../css-classes-reference.rst:130
 msgid "strong emphasis"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:123
+#: ../../../css-classes-reference.rst:132
 msgid "formula"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:123
+#: ../../../css-classes-reference.rst:132
 msgid "mathematical formula"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:125
+#: ../../../css-classes-reference.rst:134
 msgid "link"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:125
+#: ../../../css-classes-reference.rst:134
 msgid "hyperlink"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:127
+#: ../../../css-classes-reference.rst:136
 msgid "quote"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:127
+#: ../../../css-classes-reference.rst:136
 msgid "quotation or blockquote"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:129
+#: ../../../css-classes-reference.rst:138
 msgid "**CSS**"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:131
+#: ../../../css-classes-reference.rst:140
 msgid "selector-tag"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:131
+#: ../../../css-classes-reference.rst:140
 msgid "tag selector"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:133
+#: ../../../css-classes-reference.rst:142
 msgid "selector-id"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:133
+#: ../../../css-classes-reference.rst:142
 msgid "#id selector"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:135
+#: ../../../css-classes-reference.rst:144
 msgid "selector-class"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:135
+#: ../../../css-classes-reference.rst:144
 msgid ".class selector"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:137
+#: ../../../css-classes-reference.rst:146
 msgid "selector-attr"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:137
+#: ../../../css-classes-reference.rst:146
 msgid "[attr] selector"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:139
+#: ../../../css-classes-reference.rst:148
 msgid "selector-pseudo"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:139
+#: ../../../css-classes-reference.rst:148
 msgid ":pseudo selector"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:141
+#: ../../../css-classes-reference.rst:150
 msgid "**Templates**"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:143
+#: ../../../css-classes-reference.rst:152
 msgid "template-tag"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:143
+#: ../../../css-classes-reference.rst:152
 msgid "tag of a template language"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:145
+#: ../../../css-classes-reference.rst:154
 msgid "template-variable"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:145
+#: ../../../css-classes-reference.rst:154
 msgid "variable in a template language"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:147
+#: ../../../css-classes-reference.rst:156
 msgid "**diff**"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:149
+#: ../../../css-classes-reference.rst:158
 msgid "addition"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:149
+#: ../../../css-classes-reference.rst:158
 msgid "added or changed line"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:151
+#: ../../../css-classes-reference.rst:160
 msgid "deletion"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:151
+#: ../../../css-classes-reference.rst:160
 msgid "deleted line"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:155
+#: ../../../css-classes-reference.rst:164
 msgid "A note on scopes with sub-scopes"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:157
+#: ../../../css-classes-reference.rst:166
 msgid ""
 "Some scope names above have a ``.`` in them.  We use this notation to "
 "specify sub-scopes.  In the generated HTML this will output multiple "
@@ -502,51 +536,51 @@ msgid ""
 "``title.class.other``."
 msgstr ""
 
-#: ../../../css-classes-reference.rst:162
+#: ../../../css-classes-reference.rst:171
 msgid "The CSS class names generated would be:"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:164
+#: ../../../css-classes-reference.rst:173
 msgid "``hljs-title``"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:165
+#: ../../../css-classes-reference.rst:174
 msgid "``class_``"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:166
+#: ../../../css-classes-reference.rst:175
 msgid "``other__``"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:168
+#: ../../../css-classes-reference.rst:177
 msgid ""
 "The top-level scope is always the one that has the configured prefix applied."
 msgstr ""
 
-#: ../../../css-classes-reference.rst:170
+#: ../../../css-classes-reference.rst:179
 msgid "The generated HTML would be:"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:174
+#: ../../../css-classes-reference.rst:183
 msgid "<span class=\"hljs-title class_ other__\">Render</span>"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:176
+#: ../../../css-classes-reference.rst:185
 msgid "A theme could then simply target that using the following CSS:"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:178
+#: ../../../css-classes-reference.rst:187
 msgid ""
 ".hljs-title.class_.other__ {\n"
 "   color: blue;\n"
 "}"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:186
+#: ../../../css-classes-reference.rst:195
 msgid "A note on newer scopes"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:188
+#: ../../../css-classes-reference.rst:197
 msgid ""
 "Some scopes have been added more recently and do not enjoy universal theme "
 "support.  For themes without support, these items will simply not be "
@@ -554,84 +588,84 @@ msgid ""
 "highlighted better as support improves over time."
 msgstr ""
 
-#: ../../../css-classes-reference.rst:193
+#: ../../../css-classes-reference.rst:202
 msgid "A list of these scopes:"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:201
+#: ../../../css-classes-reference.rst:210
 msgid "Reserved scopes"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:203
+#: ../../../css-classes-reference.rst:212
 msgid ""
 "The below scopes (ReasonML) are left here for documentation purposes but may "
 "not be used in other grammars because they are very poorly supported by all "
 "themes."
 msgstr ""
 
-#: ../../../css-classes-reference.rst:207
+#: ../../../css-classes-reference.rst:216
 msgid "If you'd like to help out with the larger issue here:"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:209
+#: ../../../css-classes-reference.rst:218
 msgid "https://github.com/highlightjs/highlight.js/issues/2521"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:210
+#: ../../../css-classes-reference.rst:219
 msgid "https://github.com/highlightjs/highlight.js/issues/2500"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:213
+#: ../../../css-classes-reference.rst:222
 msgid "**ReasonML**"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:215
+#: ../../../css-classes-reference.rst:224
 msgid "pattern-match"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:215
+#: ../../../css-classes-reference.rst:224
 msgid "pattern matching matchers"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:217
+#: ../../../css-classes-reference.rst:226
 msgid "typing"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:217
+#: ../../../css-classes-reference.rst:226
 msgid "type signatures on function parameters"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:219
+#: ../../../css-classes-reference.rst:228
 msgid "constructor"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:219
+#: ../../../css-classes-reference.rst:228
 msgid "type constructors"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:221
+#: ../../../css-classes-reference.rst:230
 msgid "module-access"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:221
+#: ../../../css-classes-reference.rst:230
 msgid "scope access into a module"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:223
+#: ../../../css-classes-reference.rst:232
 msgid "module"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:223
+#: ../../../css-classes-reference.rst:232
 msgid "module reference within scope access"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:228
+#: ../../../css-classes-reference.rst:237
 msgid "Language names and aliases"
 msgstr ""
 
-#: ../../../css-classes-reference.rst:230
+#: ../../../css-classes-reference.rst:239
 msgid ""
 "The language names and aliases table has moved to `SUPPORTED_LANGUAGES.md "
-"<https://github.com/highlightjs/highlight.js/blob/main/SUPPORTED_LANGUAGES."
-"md>`_."
+"<https://github.com/highlightjs/highlight.js/blob/main/"
+"SUPPORTED_LANGUAGES.md>`_."
 msgstr ""

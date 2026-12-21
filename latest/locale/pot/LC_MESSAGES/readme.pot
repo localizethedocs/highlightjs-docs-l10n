@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: highlight.js latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 04:29+0000\n"
+"POT-Creation-Date: 2026-12-21 17:49+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -192,83 +192,79 @@ msgid "[Using custom HTML](#using-custom-html)"
 msgstr ""
 
 #: ../../../readme.md:41
-msgid "[Using with Vue.js](#using-with-vuejs)"
-msgstr ""
-
-#: ../../../readme.md:42
 msgid "[Using Web Workers](#using-web-workers)"
 msgstr ""
 
-#: ../../../readme.md:43
+#: ../../../readme.md:42
 msgid "[Importing the Library](#importing-the-library)"
 msgstr ""
 
-#: ../../../readme.md:44
+#: ../../../readme.md:43
 msgid ""
 "[Node.js CommonJS Modules / `require`](#nodejs-commonjs-modules--require)"
 msgstr ""
 
-#: ../../../readme.md:45
+#: ../../../readme.md:44
 msgid "[Node.js ES6 Modules / `import`](#nodejs-es6-modules--import)"
 msgstr ""
 
-#: ../../../readme.md:46
+#: ../../../readme.md:45
 msgid "[Browser ES6 Modules](#browser-es6-modules)"
 msgstr ""
 
-#: ../../../readme.md:47
+#: ../../../readme.md:46
 msgid "[Getting the Library](#getting-the-library)"
 msgstr ""
 
-#: ../../../readme.md:48
+#: ../../../readme.md:47
 msgid "[Fetch via CDN](#fetch-via-cdn)"
 msgstr ""
 
-#: ../../../readme.md:49
+#: ../../../readme.md:48
 msgid "[cdnjs (link)](#cdnjs-link)"
 msgstr ""
 
-#: ../../../readme.md:50
+#: ../../../readme.md:49
 msgid "[jsdelivr (link)](#jsdelivr-link)"
 msgstr ""
 
-#: ../../../readme.md:51
+#: ../../../readme.md:50
 msgid "[unpkg (link)](#unpkg-link)"
 msgstr ""
 
-#: ../../../readme.md:52
+#: ../../../readme.md:51
 msgid "[Download prebuilt CDN assets](#download-prebuilt-cdn-assets)"
 msgstr ""
 
-#: ../../../readme.md:53
+#: ../../../readme.md:52
 msgid "[Download from our website](#download-from-our-website)"
 msgstr ""
 
-#: ../../../readme.md:54
+#: ../../../readme.md:53
 msgid "[Install via NPM package](#install-via-npm-package)"
 msgstr ""
 
-#: ../../../readme.md:55
+#: ../../../readme.md:54
 msgid "[Build from Source](#build-from-source)"
 msgstr ""
 
-#: ../../../readme.md:56
+#: ../../../readme.md:55
 msgid "[Requirements](#requirements)"
 msgstr ""
 
-#: ../../../readme.md:57
+#: ../../../readme.md:56
 msgid "[License](#license)"
 msgstr ""
 
-#: ../../../readme.md:58
+#: ../../../readme.md:57
 msgid "[Links](#links)"
 msgstr ""
 
-#: ../../../readme.md:62
+#: ../../../readme.md:61
 msgid "Upgrading to Version 11"
 msgstr ""
 
-#: ../../../readme.md:64
+#: ../../../readme.md:63
 msgid ""
 "As always, major releases do contain breaking changes which may require "
 "action from users.  Please read [VERSION_11_UPGRADE.md](https://github.com/"
@@ -276,44 +272,44 @@ msgid ""
 "summary of breaking changes and any actions you may need to take."
 msgstr ""
 
-#: ../../../readme.md:67
+#: ../../../readme.md:66
 msgid "Support for older versions <!-- omit in toc -->"
 msgstr ""
 
-#: ../../../readme.md:67 ../../../readme.md:370 ../../../readme.md:379
-#: ../../../readme.md:395 ../../../readme.md:404 ../../../readme.md:418
-#: ../../../readme.md:427
+#: ../../../readme.md:66 ../../../readme.md:364 ../../../readme.md:373
+#: ../../../readme.md:389 ../../../readme.md:398 ../../../readme.md:412
+#: ../../../readme.md:421
 msgid "<!-- omit in toc -->"
 msgstr ""
 
-#: ../../../readme.md:69
+#: ../../../readme.md:68
 msgid ""
 "Please see [SECURITY.md](https://github.com/highlightjs/highlight.js/blob/"
 "main/SECURITY.md) for long-term support information."
 msgstr ""
 
-#: ../../../readme.md:73
+#: ../../../readme.md:72
 msgid "Basic Usage"
 msgstr ""
 
-#: ../../../readme.md:74
+#: ../../../readme.md:73
 msgid "In the Browser"
 msgstr ""
 
-#: ../../../readme.md:76
+#: ../../../readme.md:75
 msgid ""
 "The bare minimum for using highlight.js on a web page is linking to the "
 "library along with one of the themes and calling [`highlightAll`][1]:"
 msgstr ""
 
-#: ../../../readme.md:79
+#: ../../../readme.md:78
 msgid ""
 "<link rel=\"stylesheet\" href=\"/path/to/styles/default.min.css\">\n"
 "<script src=\"/path/to/highlight.min.js\"></script>\n"
 "<script>hljs.highlightAll();</script>\n"
 msgstr ""
 
-#: ../../../readme.md:85
+#: ../../../readme.md:84
 msgid ""
 "This will find and highlight code inside of `<pre><code>` tags; it tries to "
 "detect the language automatically. If automatic detection doesn’t work for "
@@ -321,70 +317,70 @@ msgid ""
 "manually by using the `class` attribute:"
 msgstr ""
 
-#: ../../../readme.md:90
+#: ../../../readme.md:89
 msgid "<pre><code class=\"language-html\">...</code></pre>\n"
 msgstr ""
 
-#: ../../../readme.md:94
+#: ../../../readme.md:93
 msgid "Plaintext Code Blocks"
 msgstr ""
 
-#: ../../../readme.md:96
+#: ../../../readme.md:95
 msgid ""
 "To apply the Highlight.js styling to plaintext without actually highlighting "
 "it, use the `plaintext` language:"
 msgstr ""
 
-#: ../../../readme.md:98
+#: ../../../readme.md:97
 msgid "<pre><code class=\"language-plaintext\">...</code></pre>\n"
 msgstr ""
 
-#: ../../../readme.md:102
+#: ../../../readme.md:101
 msgid "Ignoring a Code Block"
 msgstr ""
 
-#: ../../../readme.md:104
+#: ../../../readme.md:103
 msgid ""
 "To skip highlighting of a code block completely, use the `nohighlight` class:"
 msgstr ""
 
-#: ../../../readme.md:106
+#: ../../../readme.md:105
 msgid "<pre><code class=\"nohighlight\">...</code></pre>\n"
 msgstr ""
 
-#: ../../../readme.md:110
+#: ../../../readme.md:109
 msgid "Node.js on the Server"
 msgstr ""
 
-#: ../../../readme.md:112
+#: ../../../readme.md:111
 msgid "The bare minimum to auto-detect the language and highlight some code."
 msgstr ""
 
-#: ../../../readme.md:114
+#: ../../../readme.md:113
 msgid ""
 "// load the library and ALL languages\n"
 "hljs = require('highlight.js');\n"
 "html = hljs.highlightAuto('<h1>Hello World!</h1>').value\n"
 msgstr ""
 
-#: ../../../readme.md:120
+#: ../../../readme.md:119
 msgid "To load only a \"common\" subset of popular languages:"
 msgstr ""
 
-#: ../../../readme.md:122
+#: ../../../readme.md:121
 msgid "hljs = require('highlight.js/lib/common');\n"
 msgstr ""
 
-#: ../../../readme.md:126
+#: ../../../readme.md:125
 msgid "To highlight code with a specific language, use `highlight`:"
 msgstr ""
 
-#: ../../../readme.md:128
+#: ../../../readme.md:127
 msgid ""
 "html = hljs.highlight('<h1>Hello World!</h1>', {language: 'xml'}).value\n"
 msgstr ""
 
-#: ../../../readme.md:132
+#: ../../../readme.md:131
 msgid ""
 "See [Importing the Library](#importing-the-library) for more examples of "
 "`require` vs `import` usage, etc.  For more information about the result "
@@ -392,11 +388,11 @@ msgid ""
 "(https://highlightjs.readthedocs.io/en/latest/api.html)."
 msgstr ""
 
-#: ../../../readme.md:136
+#: ../../../readme.md:135
 msgid "Supported Languages"
 msgstr ""
 
-#: ../../../readme.md:138
+#: ../../../readme.md:137
 msgid ""
 "Highlight.js supports over 180 languages in the core library.  There are "
 "also 3rd party language definitions available to support even more "
@@ -404,24 +400,24 @@ msgid ""
 "[SUPPORTED_LANGUAGES.md][9]."
 msgstr ""
 
-#: ../../../readme.md:141
+#: ../../../readme.md:140
 msgid "Custom Usage"
 msgstr ""
 
-#: ../../../readme.md:143
+#: ../../../readme.md:142
 msgid ""
 "If you need a bit more control over the initialization of Highlight.js, you "
 "can use the [`highlightElement`][3] and [`configure`][4] functions. This "
 "allows you to better control *what* to highlight and *when*."
 msgstr ""
 
-#: ../../../readme.md:147
+#: ../../../readme.md:146
 msgid ""
 "For example, here’s the rough equivalent of calling [`highlightAll`][1] but "
 "doing the work manually instead:"
 msgstr ""
 
-#: ../../../readme.md:149
+#: ../../../readme.md:148
 msgid ""
 "document.addEventListener('DOMContentLoaded', (event) => {\n"
 "  document.querySelectorAll('pre code').forEach((el) => {\n"
@@ -430,15 +426,15 @@ msgid ""
 "});\n"
 msgstr ""
 
-#: ../../../readme.md:157
+#: ../../../readme.md:156
 msgid "Please refer to the documentation for [`configure`][4] options."
 msgstr ""
 
-#: ../../../readme.md:160
+#: ../../../readme.md:159
 msgid "Using custom HTML"
 msgstr ""
 
-#: ../../../readme.md:162
+#: ../../../readme.md:161
 msgid ""
 "We strongly recommend `<pre><code>` wrapping for code blocks. It's quite "
 "semantic and \"just works\" out of the box with zero fiddling. It is "
@@ -446,19 +442,19 @@ msgid ""
 "special attention to preserving linebreaks."
 msgstr ""
 
-#: ../../../readme.md:167
+#: ../../../readme.md:166
 msgid "Let's say your markup for code blocks uses divs:"
 msgstr ""
 
-#: ../../../readme.md:169
+#: ../../../readme.md:168
 msgid "<div class='code'>...</div>\n"
 msgstr ""
 
-#: ../../../readme.md:173
+#: ../../../readme.md:172
 msgid "To highlight such blocks manually:"
 msgstr ""
 
-#: ../../../readme.md:175
+#: ../../../readme.md:174
 msgid ""
 "// first, find all the div.code blocks\n"
 "document.querySelectorAll('div.code').forEach(el => {\n"
@@ -467,63 +463,39 @@ msgid ""
 "});\n"
 msgstr ""
 
-#: ../../../readme.md:183
+#: ../../../readme.md:182
 msgid ""
 "Without using a tag that preserves linebreaks (like `pre`) you'll need some "
 "additional CSS to help preserve them.  You could also [pre and post-process "
 "line breaks with a plug-in][brPlugin], but *we recommend using CSS*."
 msgstr ""
 
-#: ../../../readme.md:189
+#: ../../../readme.md:188
 msgid "To preserve linebreaks inside a `div` using CSS:"
 msgstr ""
 
-#: ../../../readme.md:191
+#: ../../../readme.md:190
 msgid ""
 "div.code {\n"
 "  white-space: pre;\n"
 "}\n"
 msgstr ""
 
-#: ../../../readme.md:198
-msgid "Using with Vue.js"
-msgstr ""
-
-#: ../../../readme.md:200
-msgid ""
-"See [highlightjs/vue-plugin](https://github.com/highlightjs/vue-plugin) for "
-"a simple Vue plugin that works great with Highlight.js."
-msgstr ""
-
-#: ../../../readme.md:202
-msgid "An example of `vue-plugin` in action:"
-msgstr ""
-
-#: ../../../readme.md:204
-msgid ""
-"  <div id=\"app\">\n"
-"    <!-- bind to a data property named `code` -->\n"
-"    <highlightjs autodetect :code=\"code\" />\n"
-"    <!-- or literal code works as well -->\n"
-"    <highlightjs language='javascript' code=\"var x = 5;\" />\n"
-"  </div>\n"
-msgstr ""
-
-#: ../../../readme.md:213
+#: ../../../readme.md:197
 msgid "Using Web Workers"
 msgstr ""
 
-#: ../../../readme.md:215
+#: ../../../readme.md:199
 msgid ""
 "You can run highlighting inside a web worker to avoid freezing the browser "
 "window while dealing with very big chunks of code."
 msgstr ""
 
-#: ../../../readme.md:218
+#: ../../../readme.md:202
 msgid "In your main script:"
 msgstr ""
 
-#: ../../../readme.md:220
+#: ../../../readme.md:204
 msgid ""
 "addEventListener('load', () => {\n"
 "  const code = document.querySelector('#code');\n"
@@ -533,11 +505,11 @@ msgid ""
 "});\n"
 msgstr ""
 
-#: ../../../readme.md:229
+#: ../../../readme.md:213
 msgid "In worker.js:"
 msgstr ""
 
-#: ../../../readme.md:231
+#: ../../../readme.md:215
 msgid ""
 "onmessage = (event) => {\n"
 "  importScripts('<path>/highlight.min.js');\n"
@@ -546,25 +518,25 @@ msgid ""
 "};\n"
 msgstr ""
 
-#: ../../../readme.md:239
+#: ../../../readme.md:223
 msgid "Importing the Library"
 msgstr ""
 
-#: ../../../readme.md:241
+#: ../../../readme.md:225
 msgid ""
 "First, you'll likely be installing the library via `npm` or `yarn` -- see "
 "[Getting the Library](#getting-the-library)."
 msgstr ""
 
-#: ../../../readme.md:244
+#: ../../../readme.md:228
 msgid "Node.js CommonJS Modules / `require`"
 msgstr ""
 
-#: ../../../readme.md:246
+#: ../../../readme.md:230
 msgid "Requiring the top-level library will load all languages:"
 msgstr ""
 
-#: ../../../readme.md:248
+#: ../../../readme.md:232
 msgid ""
 "// require the highlight.js library, including all languages\n"
 "const hljs = require('./highlight.js');\n"
@@ -572,21 +544,21 @@ msgid ""
 "span>').value\n"
 msgstr ""
 
-#: ../../../readme.md:254
+#: ../../../readme.md:238
 msgid ""
 "For a smaller footprint, load our common subset of languages (the same set "
 "used for our default web build)."
 msgstr ""
 
-#: ../../../readme.md:256
+#: ../../../readme.md:240
 msgid "const hljs = require('highlight.js/lib/common');\n"
 msgstr ""
 
-#: ../../../readme.md:260
+#: ../../../readme.md:244
 msgid "For the smallest footprint, load only the languages you need:"
 msgstr ""
 
-#: ../../../readme.md:262
+#: ../../../readme.md:246
 msgid ""
 "const hljs = require('highlight.js/lib/core');\n"
 "hljs.registerLanguage('xml', require('highlight.js/lib/languages/xml'));\n"
@@ -595,59 +567,59 @@ msgid ""
 "{language: 'xml'}).value\n"
 msgstr ""
 
-#: ../../../readme.md:270
+#: ../../../readme.md:254
 msgid "Node.js ES6 Modules / `import`"
 msgstr ""
 
-#: ../../../readme.md:272
+#: ../../../readme.md:256
 msgid "The default import will register all languages:"
 msgstr ""
 
-#: ../../../readme.md:274
+#: ../../../readme.md:258
 msgid "import hljs from 'highlight.js';\n"
 msgstr ""
 
-#: ../../../readme.md:278
+#: ../../../readme.md:262
 msgid ""
 "It is more efficient to import only the library and register the languages "
 "you need:"
 msgstr ""
 
-#: ../../../readme.md:280
+#: ../../../readme.md:264
 msgid ""
 "import hljs from 'highlight.js/lib/core';\n"
 "import javascript from 'highlight.js/lib/languages/javascript';\n"
 "hljs.registerLanguage('javascript', javascript);\n"
 msgstr ""
 
-#: ../../../readme.md:286
+#: ../../../readme.md:270
 msgid ""
 "If your build tool processes CSS imports, you can also import the theme "
 "directly as a module:"
 msgstr ""
 
-#: ../../../readme.md:288
+#: ../../../readme.md:272
 msgid ""
 "import hljs from 'highlight.js';\n"
 "import 'highlight.js/styles/github.css';\n"
 msgstr ""
 
-#: ../../../readme.md:293
+#: ../../../readme.md:277
 msgid "Browser ES6 Modules"
 msgstr ""
 
-#: ../../../readme.md:295
+#: ../../../readme.md:279
 msgid ""
 "*Note: For now you'll want to install `@highlightjs/cdn-assets` package "
 "instead of `highlight.js`. See [Download prebuilt CDN assets](#download-"
 "prebuilt-cdn-assets)*"
 msgstr ""
 
-#: ../../../readme.md:298
+#: ../../../readme.md:282
 msgid "To import the library and register only those languages that you need:"
 msgstr ""
 
-#: ../../../readme.md:300
+#: ../../../readme.md:284
 msgid ""
 "import hljs from './assets/js/@highlightjs/cdn-assets/es/core.js';\n"
 "import javascript from './assets/js/@highlightjs/cdn-assets/es/languages/"
@@ -656,29 +628,29 @@ msgid ""
 "hljs.registerLanguage('javascript', javascript);\n"
 msgstr ""
 
-#: ../../../readme.md:307
+#: ../../../readme.md:291
 msgid "To import the library and register all languages:"
 msgstr ""
 
-#: ../../../readme.md:309
+#: ../../../readme.md:293
 msgid ""
 "import hljs from './assets/js/@highlightjs/cdn-assets/es/highlight.js';\n"
 msgstr ""
 
-#: ../../../readme.md:313
+#: ../../../readme.md:297
 msgid ""
 "*Note: The path to these files will vary depending on where you have "
 "installed/copied them within your project or site. The above path is only an "
 "example.*"
 msgstr ""
 
-#: ../../../readme.md:316
+#: ../../../readme.md:300
 msgid ""
 "You can also use [`importmap`](https://developer.mozilla.org/en-US/docs/Web/"
 "HTML/Element/script/type/importmap) to import in similar way as Node:"
 msgstr ""
 
-#: ../../../readme.md:318
+#: ../../../readme.md:302
 msgid ""
 "<script type=\"importmap\">\n"
 "{\n"
@@ -689,14 +661,14 @@ msgid ""
 "</script>\n"
 msgstr ""
 
-#: ../../../readme.md:328
+#: ../../../readme.md:312
 msgid ""
 "Use the above code in your HTML. After that, your JavaScript can import "
 "using the named key from your `importmap`, for example `@highlightjs` in "
 "this case:"
 msgstr ""
 
-#: ../../../readme.md:331
+#: ../../../readme.md:315
 msgid ""
 "import hljs from '@highlightjs/core.js';\n"
 "import javascript from '@highlightjs/languages/javascript.min.js';\n"
@@ -704,18 +676,18 @@ msgid ""
 "hljs.registerLanguage('javascript', javascript);\n"
 msgstr ""
 
-#: ../../../readme.md:338
+#: ../../../readme.md:322
 msgid ""
 "*Note: You can also import directly from fully static URLs, such as our very "
 "own pre-built ES6 Module CDN resources. See [Fetch via CDN](#fetch-via-cdn) "
 "for specific examples.*"
 msgstr ""
 
-#: ../../../readme.md:341
+#: ../../../readme.md:325
 msgid "Getting the Library"
 msgstr ""
 
-#: ../../../readme.md:343
+#: ../../../readme.md:327
 msgid ""
 "You can get highlight.js as a hosted, or custom-build, browser script or as "
 "a server module. Right out of the box the browser script supports both AMD "
@@ -725,44 +697,62 @@ msgid ""
 "rather than something meant for a server."
 msgstr ""
 
-#: ../../../readme.md:351
+#: ../../../readme.md:335
 msgid ""
 "**Do not link to GitHub directly.** The library is not supposed to work "
 "straight from the source, it requires building. If none of the pre-packaged "
 "options work for you refer to the [building documentation][6]."
 msgstr ""
 
-#: ../../../readme.md:355
+#: ../../../readme.md:339
 msgid ""
 "**On Almond.** You need to use the optimizer to give the module a name. For "
 "example:"
 msgstr ""
 
-#: ../../../readme.md:358
+#: ../../../readme.md:342
 msgid "r.js -o name=hljs paths.hljs=/path/to/highlight out=highlight.js\n"
 msgstr ""
 
-#: ../../../readme.md:362
+#: ../../../readme.md:346
 msgid "Fetch via CDN"
 msgstr ""
 
-#: ../../../readme.md:364
+#: ../../../readme.md:348
 msgid ""
 "A prebuilt version of Highlight.js bundled with many common languages is "
-"hosted by several popular CDNs. When using Highlight.js via CDN you can use "
-"Subresource Integrity for additional security.  For details see [DIGESTS.md]"
-"(https://github.com/highlightjs/cdn-release/blob/main/DIGESTS.md)."
+"hosted by several popular CDNs."
 msgstr ""
 
-#: ../../../readme.md:368
+#: ../../../readme.md:350
+msgid "Subresource Integrity"
+msgstr ""
+
+#: ../../../readme.md:352
+msgid ""
+"To let the browser verify a CDN script before running it, copy the SHA-384 "
+"digest for that exact file from [DIGESTS.md](https://github.com/highlightjs/"
+"cdn-release/blob/main/DIGESTS.md). Select the tag matching your script "
+"version in the CDN repository first. Replace the placeholder below with the "
+"full digest, including `sha384-`:"
+msgstr ""
+
+#: ../../../readme.md:357
+msgid ""
+"<script src=\"https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.13.0/"
+"build/highlight.min.js\"\n"
+"        integrity=\"HASHGOESHERE\" crossorigin=\"anonymous\"></script>\n"
+msgstr ""
+
+#: ../../../readme.md:362
 msgid "cdnjs ([link](https://cdnjs.com/libraries/highlight.js))"
 msgstr ""
 
-#: ../../../readme.md:370 ../../../readme.md:395 ../../../readme.md:418
+#: ../../../readme.md:364 ../../../readme.md:389 ../../../readme.md:412
 msgid "Common JS <!-- omit in toc -->"
 msgstr ""
 
-#: ../../../readme.md:372
+#: ../../../readme.md:366
 msgid ""
 "<link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/"
 "highlight.js/11.13.0/styles/default.min.css\">\n"
@@ -773,11 +763,11 @@ msgid ""
 "languages/go.min.js\"></script>\n"
 msgstr ""
 
-#: ../../../readme.md:379 ../../../readme.md:404 ../../../readme.md:427
+#: ../../../readme.md:373 ../../../readme.md:398 ../../../readme.md:421
 msgid "ES6 Modules <!-- omit in toc -->"
 msgstr ""
 
-#: ../../../readme.md:381
+#: ../../../readme.md:375
 msgid ""
 "<link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/"
 "highlight.js/11.13.0/styles/dark.min.css\">\n"
@@ -792,13 +782,13 @@ msgid ""
 "\n"
 msgstr ""
 
-#: ../../../readme.md:393
+#: ../../../readme.md:387
 msgid ""
 "jsdelivr ([link](https://www.jsdelivr.com/package/gh/highlightjs/cdn-"
 "release))"
 msgstr ""
 
-#: ../../../readme.md:397
+#: ../../../readme.md:391
 msgid ""
 "<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/gh/highlightjs/cdn-"
 "release@11.13.0/build/styles/default.min.css\">\n"
@@ -809,7 +799,7 @@ msgid ""
 "build/languages/go.min.js\"></script>\n"
 msgstr ""
 
-#: ../../../readme.md:406
+#: ../../../readme.md:400
 msgid ""
 "<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/gh/highlightjs/cdn-"
 "release@11.13.0/build/styles/default.min.css\">\n"
@@ -823,11 +813,11 @@ msgid ""
 "</script>\n"
 msgstr ""
 
-#: ../../../readme.md:416
+#: ../../../readme.md:410
 msgid "unpkg ([link](https://unpkg.com/browse/@highlightjs/cdn-assets/))"
 msgstr ""
 
-#: ../../../readme.md:420
+#: ../../../readme.md:414
 msgid ""
 "<link rel=\"stylesheet\" href=\"https://unpkg.com/@highlightjs/cdn-"
 "assets@11.13.0/styles/default.min.css\">\n"
@@ -838,7 +828,7 @@ msgid ""
 "go.min.js\"></script>\n"
 msgstr ""
 
-#: ../../../readme.md:429
+#: ../../../readme.md:423
 msgid ""
 "<link rel=\"stylesheet\" href=\"https://unpkg.com/@highlightjs/cdn-"
 "assets@11.13.0/styles/default.min.css\">\n"
@@ -852,18 +842,18 @@ msgid ""
 "</script>\n"
 msgstr ""
 
-#: ../../../readme.md:440
+#: ../../../readme.md:434
 msgid ""
 "**Note:** *The CDN-hosted `highlight.min.js` package doesn't bundle every "
 "language.* It would be very large. You can find our list of \"common\" "
 "languages that we bundle by default on our [download page][5]."
 msgstr ""
 
-#: ../../../readme.md:443
+#: ../../../readme.md:437
 msgid "Download prebuilt CDN assets"
 msgstr ""
 
-#: ../../../readme.md:445
+#: ../../../readme.md:439
 msgid ""
 "You can also download and self-host the same assets we serve up via our own "
 "CDNs.  We publish those builds to the [cdn-release](https://github.com/"
@@ -872,47 +862,47 @@ msgid ""
 "`highlight.min.js` and a single CSS file."
 msgstr ""
 
-#: ../../../readme.md:447
+#: ../../../readme.md:441
 msgid ""
 "There is also an npm package [@highlightjs/cdn-assets](https://www.npmjs.com/"
 "package/@highlightjs/cdn-assets) if pulling the assets in via `npm` or "
 "`yarn` would be easier for your build process."
 msgstr ""
 
-#: ../../../readme.md:449
+#: ../../../readme.md:443
 msgid "Download from our website"
 msgstr ""
 
-#: ../../../readme.md:451
+#: ../../../readme.md:445
 msgid ""
 "The [download page][5] can quickly generate a custom single-file minified "
 "bundle including only the languages you desire."
 msgstr ""
 
-#: ../../../readme.md:453
+#: ../../../readme.md:447
 msgid ""
 "**Note:** [Building from source](#build-from-source) can produce slightly "
 "smaller builds than the website download."
 msgstr ""
 
-#: ../../../readme.md:456
+#: ../../../readme.md:450
 msgid "Install via NPM package"
 msgstr ""
 
-#: ../../../readme.md:458
+#: ../../../readme.md:452
 msgid ""
 "Our NPM package including all supported languages can be installed with NPM "
 "or Yarn:"
 msgstr ""
 
-#: ../../../readme.md:460
+#: ../../../readme.md:454
 msgid ""
 "npm install highlight.js\n"
 "# or\n"
 "yarn add highlight.js\n"
 msgstr ""
 
-#: ../../../readme.md:466
+#: ../../../readme.md:460
 msgid ""
 "There is also another npm package [@highlightjs/cdn-assets](https://"
 "www.npmjs.com/package/@highlightjs/cdn-assets) that contains prebuilt CDN "
@@ -920,80 +910,80 @@ msgid ""
 "modules):"
 msgstr ""
 
-#: ../../../readme.md:468
+#: ../../../readme.md:462
 msgid ""
 "npm install @highlightjs/cdn-assets\n"
 "# or\n"
 "yarn add @highlightjs/cdn-assets\n"
 msgstr ""
 
-#: ../../../readme.md:474
+#: ../../../readme.md:468
 msgid "Alternatively, you can build the NPM package from source."
 msgstr ""
 
-#: ../../../readme.md:477
+#: ../../../readme.md:471
 msgid "Build from Source"
 msgstr ""
 
-#: ../../../readme.md:479
+#: ../../../readme.md:473
 msgid "The [current source code][10] is always available on GitHub."
 msgstr ""
 
-#: ../../../readme.md:481
+#: ../../../readme.md:475
 msgid ""
 "node tools/build.js -t node\n"
 "node tools/build.js -t browser :common\n"
 "node tools/build.js -t cdn :common\n"
 msgstr ""
 
-#: ../../../readme.md:487
+#: ../../../readme.md:481
 msgid "See our [building documentation][6] for more information."
 msgstr ""
 
-#: ../../../readme.md:490
+#: ../../../readme.md:484
 msgid "Requirements"
 msgstr ""
 
-#: ../../../readme.md:492
+#: ../../../readme.md:486
 msgid ""
 "Highlight.js works on all modern browsers and currently supported Node.js "
 "versions.  You'll need the following software to contribute to the core "
 "library:"
 msgstr ""
 
-#: ../../../readme.md:494
+#: ../../../readme.md:488
 msgid "Node.js >= 12.x"
 msgstr ""
 
-#: ../../../readme.md:495
+#: ../../../readme.md:489
 msgid "npm >= 6.x"
 msgstr ""
 
-#: ../../../readme.md:497
+#: ../../../readme.md:491
 msgid "License"
 msgstr ""
 
-#: ../../../readme.md:499
+#: ../../../readme.md:493
 msgid ""
 "Highlight.js is released under the BSD License. See our [LICENSE][7] file "
 "for details."
 msgstr ""
 
-#: ../../../readme.md:503
+#: ../../../readme.md:497
 msgid "Links"
 msgstr ""
 
-#: ../../../readme.md:505
+#: ../../../readme.md:499
 msgid "The official website for the library is <https://highlightjs.org/>."
 msgstr ""
 
-#: ../../../readme.md:507
+#: ../../../readme.md:501
 msgid ""
-"Further in-depth documentation for the API and other topics is at <http://"
+"Further in-depth documentation for the API and other topics is at <https://"
 "highlightjs.readthedocs.io/>."
 msgstr ""
 
-#: ../../../readme.md:510
+#: ../../../readme.md:504
 msgid ""
 "A list of the Core Team and contributors can be found in the "
 "[CONTRIBUTORS.md][8] file."

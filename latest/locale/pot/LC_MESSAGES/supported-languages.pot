@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: highlight.js latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 04:29+0000\n"
+"POT-Creation-Date: 2026-12-21 17:49+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -352,6 +352,18 @@ msgstr ""
 
 #: ../../../supported-languages.md:0
 msgid "[highlightjs-blade](https://github.com/miken32/highlightjs-blade)"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid "Blyx"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid "blyx"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid "[highlightjs-blyx](https://github.com/Rahulchaube1/highlightjs-blyx)"
 msgstr ""
 
 #: ../../../supported-languages.md:0
@@ -3075,15 +3087,15 @@ msgstr ""
 msgid "[highlightjs-zig](https://github.com/fwx5618177/highlightjs-zig)"
 msgstr ""
 
-#: ../../../supported-languages.md:324
+#: ../../../supported-languages.md:325
 msgid "<!-- LANGLIST_END -->\n"
 msgstr ""
 
-#: ../../../supported-languages.md:326
+#: ../../../supported-languages.md:327
 msgid "The following languages are included in the \"common\" subset:"
 msgstr ""
 
-#: ../../../supported-languages.md:328
+#: ../../../supported-languages.md:329
 msgid ""
 "Bash, C, C++, C#, CSS, Diff, Go, GraphQL, HTML (XML), Ini (TOML), Java, "
 "JavaScript, JSON, Kotlin, Less, Lua, Makefile, Markdown, Objective C, Perl, "
@@ -3091,15 +3103,15 @@ msgid ""
 "TypeScript, VB.Net, WASM, YAML"
 msgstr ""
 
-#: ../../../supported-languages.md:330
+#: ../../../supported-languages.md:331
 msgid "<!-- document it until we can fix it -->\n"
 msgstr ""
 
-#: ../../../supported-languages.md:331
+#: ../../../supported-languages.md:332
 msgid "Alias Overlap"
 msgstr ""
 
-#: ../../../supported-languages.md:333
+#: ../../../supported-languages.md:334
 msgid ""
 "If you are using either of these languages at the same time please be sure "
 "to use the full name and not the alias to avoid any ambiguity."
