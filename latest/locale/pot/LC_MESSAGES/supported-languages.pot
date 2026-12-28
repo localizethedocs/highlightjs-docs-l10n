@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: highlight.js latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 04:29+0000\n"
+"POT-Creation-Date: 2026-12-28 18:37+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -173,6 +173,19 @@ msgstr ""
 
 #: ../../../supported-languages.md:0
 msgid "angelscript, asc"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid "AnTT"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid "antt"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid ""
+"[highlightjs-rattle](https://github.com/rattle-school/highlightjs-rattle)"
 msgstr ""
 
 #: ../../../supported-languages.md:0
@@ -352,6 +365,18 @@ msgstr ""
 
 #: ../../../supported-languages.md:0
 msgid "[highlightjs-blade](https://github.com/miken32/highlightjs-blade)"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid "Blyx"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid "blyx"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid "[highlightjs-blyx](https://github.com/Rahulchaube1/highlightjs-blyx)"
 msgstr ""
 
 #: ../../../supported-languages.md:0
@@ -2249,6 +2274,14 @@ msgid ""
 msgstr ""
 
 #: ../../../supported-languages.md:0
+msgid "Rattle"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid "rattle, rt"
+msgstr ""
+
+#: ../../../supported-languages.md:0
 msgid "Razor CSHTML"
 msgstr ""
 
@@ -2898,6 +2931,19 @@ msgid "vim"
 msgstr ""
 
 #: ../../../supported-languages.md:0
+msgid "Visualforce"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid "visualforce, vf"
+msgstr ""
+
+#: ../../../supported-languages.md:0
+msgid ""
+"[highlightjs-visualforce](https://github.com/dschach/highlightjs-visualforce)"
+msgstr ""
+
+#: ../../../supported-languages.md:0
 msgid "VoltScript"
 msgstr ""
 
@@ -3075,15 +3121,15 @@ msgstr ""
 msgid "[highlightjs-zig](https://github.com/fwx5618177/highlightjs-zig)"
 msgstr ""
 
-#: ../../../supported-languages.md:324
+#: ../../../supported-languages.md:328
 msgid "<!-- LANGLIST_END -->\n"
 msgstr ""
 
-#: ../../../supported-languages.md:326
+#: ../../../supported-languages.md:330
 msgid "The following languages are included in the \"common\" subset:"
 msgstr ""
 
-#: ../../../supported-languages.md:328
+#: ../../../supported-languages.md:332
 msgid ""
 "Bash, C, C++, C#, CSS, Diff, Go, GraphQL, HTML (XML), Ini (TOML), Java, "
 "JavaScript, JSON, Kotlin, Less, Lua, Makefile, Markdown, Objective C, Perl, "
@@ -3091,15 +3137,15 @@ msgid ""
 "TypeScript, VB.Net, WASM, YAML"
 msgstr ""
 
-#: ../../../supported-languages.md:330
+#: ../../../supported-languages.md:334
 msgid "<!-- document it until we can fix it -->\n"
 msgstr ""
 
-#: ../../../supported-languages.md:331
+#: ../../../supported-languages.md:335
 msgid "Alias Overlap"
 msgstr ""
 
-#: ../../../supported-languages.md:333
+#: ../../../supported-languages.md:337
 msgid ""
 "If you are using either of these languages at the same time please be sure "
 "to use the full name and not the alias to avoid any ambiguity."
