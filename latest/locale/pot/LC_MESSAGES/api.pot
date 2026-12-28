@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: highlight.js latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 04:29+0000\n"
+"POT-Creation-Date: 2026-12-28 18:37+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -25,7 +25,7 @@ msgstr ""
 msgid "Highlight.js exports a few functions as methods of the ``hljs`` object."
 msgstr ""
 
-#: ../../../api.rst:9 ../../../api.rst:249
+#: ../../../api.rst:9 ../../../api.rst:256
 msgid "highlight"
 msgstr ""
 
@@ -38,51 +38,62 @@ msgid ""
 "Core highlighting function.  Accepts the code to highlight (string) and a "
 "list of options (object). The ``language`` parameter must be present and "
 "specify the language name or alias of the grammar to be used for "
-"highlighting. The ``ignoreIllegals`` is an optional parameter that when "
-"``true`` forces highlighting to finish even in case of detecting illegal "
-"syntax for the language instead of throwing an exception."
-msgstr ""
-
-#: ../../../api.rst:22 ../../../api.rst:43
-msgid "Returns an object with the following properties:"
+"highlighting. The optional ``ignoreIllegals`` parameter defaults to "
+"``true``. When it is ``true``, highlighting continues past matches that the "
+"grammar marks as illegal. When it is ``false``, an illegal match stops "
+"highlighting: ``highlight()`` returns the HTML-escaped source without "
+"highlighting and sets ``illegal`` to ``true`` rather than throwing for that "
+"match."
 msgstr ""
 
 #: ../../../api.rst:24
+msgid ""
+"*This option is semi-private.* It exists to support ``highlightAuto`` "
+"internally and will be removed in v12. For normal use, leave it at its "
+"default of ``true``."
+msgstr ""
+
+#: ../../../api.rst:28 ../../../api.rst:50
+msgid "Returns an object with the following properties:"
+msgstr ""
+
+#: ../../../api.rst:30
 msgid ""
 "``language``: language name, same as the name passed in ``languageName``, "
 "returned for consistency with ``highlightAuto``"
 msgstr ""
 
-#: ../../../api.rst:25 ../../../api.rst:46
+#: ../../../api.rst:31 ../../../api.rst:53
 msgid "``relevance``: integer value representing the relevance score"
 msgstr ""
 
-#: ../../../api.rst:26 ../../../api.rst:47
+#: ../../../api.rst:32 ../../../api.rst:54
 msgid "``value``: HTML string with highlighting markup"
 msgstr ""
 
-#: ../../../api.rst:27
+#: ../../../api.rst:33
 msgid "``top``: top of the current mode stack"
 msgstr ""
 
-#: ../../../api.rst:28
+#: ../../../api.rst:34
 msgid ""
-"``illegal``: boolean representing whether any illegal matches were found"
+"``illegal``: whether an illegal match stopped highlighting. Illegal matches "
+"skipped because ``ignoreIllegals`` is ``true`` do not set this flag."
 msgstr ""
 
-#: ../../../api.rst:29
+#: ../../../api.rst:36
 msgid "``code``: the original raw code"
 msgstr ""
 
-#: ../../../api.rst:34
+#: ../../../api.rst:41
 msgid "highlightAuto"
 msgstr ""
 
-#: ../../../api.rst:38
+#: ../../../api.rst:45
 msgid "highlightAuto(code, languageSubset)"
 msgstr ""
 
-#: ../../../api.rst:40
+#: ../../../api.rst:47
 msgid ""
 "Highlighting with language detection. Accepts a string with the code to "
 "highlight and an optional array of language names and aliases restricting "
@@ -90,35 +101,35 @@ msgid ""
 "``configure``, but the local parameter overrides the option if set."
 msgstr ""
 
-#: ../../../api.rst:45
+#: ../../../api.rst:52
 msgid "``language``: detected language"
 msgstr ""
 
-#: ../../../api.rst:48
+#: ../../../api.rst:55
 msgid ""
 "``secondBest``: object with the same structure for second-best heuristically "
 "detected language (may be absent)"
 msgstr ""
 
-#: ../../../api.rst:52
+#: ../../../api.rst:59
 msgid "highlightElement"
 msgstr ""
 
-#: ../../../api.rst:56
+#: ../../../api.rst:63
 msgid "highlightElement(element)"
 msgstr ""
 
-#: ../../../api.rst:58
+#: ../../../api.rst:65
 msgid "Applies highlighting to a DOM node containing code."
 msgstr ""
 
-#: ../../../api.rst:60
+#: ../../../api.rst:67
 msgid ""
 "This function is the one to use to apply highlighting dynamically after page "
 "load or within initialization code of third-party JavaScript frameworks."
 msgstr ""
 
-#: ../../../api.rst:63
+#: ../../../api.rst:70
 msgid ""
 "The function uses language detection by default but you can specify the "
 "language in the ``class`` attribute of the DOM node. See the :doc:`scopes "
@@ -126,15 +137,15 @@ msgid ""
 "scopes."
 msgstr ""
 
-#: ../../../api.rst:71
+#: ../../../api.rst:78
 msgid "highlightAll"
 msgstr ""
 
-#: ../../../api.rst:75
+#: ../../../api.rst:82
 msgid "highlightAll(options)"
 msgstr ""
 
-#: ../../../api.rst:77
+#: ../../../api.rst:84
 msgid ""
 "Applies highlighting to all elements on a page (or within a specified "
 "``root``) matching the configured ``cssSelector``. The default "
@@ -142,11 +153,11 @@ msgid ""
 "This can be called before or after the page's ``onload`` event has fired."
 msgstr ""
 
-#: ../../../api.rst:81
+#: ../../../api.rst:88
 msgid "Accepts an optional options object:"
 msgstr ""
 
-#: ../../../api.rst:83
+#: ../../../api.rst:90
 msgid ""
 "``root``: a DOM ``Document``, ``Element``, ``DocumentFragment``, or "
 "``ShadowRoot`` to scope the query to. Defaults to ``document``. When a "
@@ -158,83 +169,83 @@ msgid ""
 "called."
 msgstr ""
 
-#: ../../../api.rst:87
+#: ../../../api.rst:94
 msgid ""
 "const shadowRoot = document.getElementById('widget').shadowRoot;\n"
 "hljs.highlightAll({ root: shadowRoot });"
 msgstr ""
 
-#: ../../../api.rst:92
+#: ../../../api.rst:99
 msgid "newInstance"
 msgstr ""
 
-#: ../../../api.rst:94
+#: ../../../api.rst:101
 msgid "Returns a new instance of the highlighter with default configuration."
 msgstr ""
 
-#: ../../../api.rst:98
+#: ../../../api.rst:105
 msgid "configure"
 msgstr ""
 
-#: ../../../api.rst:102
+#: ../../../api.rst:109
 msgid "configure(options)"
 msgstr ""
 
-#: ../../../api.rst:104
+#: ../../../api.rst:111
 msgid "Configures global options:"
 msgstr ""
 
-#: ../../../api.rst:106
+#: ../../../api.rst:113
 msgid ""
 "``classPrefix``: a string prefix added before class names in the generated "
 "markup, used for backwards compatibility with stylesheets."
 msgstr ""
 
-#: ../../../api.rst:107
+#: ../../../api.rst:114
 msgid ""
 "``languages``: an array of language names and aliases restricting auto "
 "detection to only these languages."
 msgstr ""
 
-#: ../../../api.rst:108
+#: ../../../api.rst:115
 msgid ""
 "``languageDetectRe``: a regex to configure how CSS class names map to "
 "language (allows class names like say `color-as-php` vs the default of "
 "`language-php`, etc.)"
 msgstr ""
 
-#: ../../../api.rst:109
+#: ../../../api.rst:116
 msgid ""
 "``noHighlightRe``: a regex to configure which CSS classes are to be skipped "
 "completely."
 msgstr ""
 
-#: ../../../api.rst:110
+#: ../../../api.rst:117
 msgid ""
 "``cssSelector``: a CSS selector to configure which elements are affected by "
 "``hljs.highlightAll``. Defaults to ``'pre code'``."
 msgstr ""
 
-#: ../../../api.rst:111
+#: ../../../api.rst:118
 msgid ""
 "``ignoreUnescapedHTML``: do not log warnings to console about unescaped HTML "
 "in code blocks"
 msgstr ""
 
-#: ../../../api.rst:112
+#: ../../../api.rst:119
 msgid ""
 "``throwUnescapedHTML``: throw a ``HTMLInjectionError`` when "
 "``highlightElement`` is asked to highlight content that includes unescaped "
 "HTML"
 msgstr ""
 
-#: ../../../api.rst:115
+#: ../../../api.rst:122
 msgid ""
 "Accepts an object representing options with the values to updated. Other "
 "options don't change ::"
 msgstr ""
 
-#: ../../../api.rst:118
+#: ../../../api.rst:125
 msgid ""
 "hljs.configure({\n"
 "  noHighlightRe: /^do-not-highlightme$/i,\n"
@@ -245,216 +256,216 @@ msgid ""
 "});"
 msgstr ""
 
-#: ../../../api.rst:127
+#: ../../../api.rst:134
 msgid "registerLanguage"
 msgstr ""
 
-#: ../../../api.rst:131
+#: ../../../api.rst:138
 msgid "registerLanguage(languageName, languageDefinition)"
 msgstr ""
 
-#: ../../../api.rst:133
+#: ../../../api.rst:140
 msgid ""
 "Adds new language to the library under the specified name. Used mostly "
 "internally."
 msgstr ""
 
-#: ../../../api.rst:135
+#: ../../../api.rst:142
 msgid ""
 "``languageName``: a string with the name of the language being registered"
 msgstr ""
 
-#: ../../../api.rst:136
+#: ../../../api.rst:143
 msgid ""
 "``languageDefinition``: a function that returns an object which represents "
 "the language definition. The function is passed the ``hljs`` object to be "
 "able to use common regular expressions defined within it."
 msgstr ""
 
-#: ../../../api.rst:142
+#: ../../../api.rst:149
 msgid "unregisterLanguage"
 msgstr ""
 
-#: ../../../api.rst:146
+#: ../../../api.rst:153
 msgid "unregisterLanguage(languageName)"
 msgstr ""
 
-#: ../../../api.rst:148
+#: ../../../api.rst:155
 msgid ""
 "Removes a language and its aliases from the library. Used mostly internally."
 msgstr ""
 
-#: ../../../api.rst:150
+#: ../../../api.rst:157
 msgid "``languageName``: a string with the name of the language being removed."
 msgstr ""
 
-#: ../../../api.rst:154
+#: ../../../api.rst:161
 msgid "registerAliases"
 msgstr ""
 
-#: ../../../api.rst:158
+#: ../../../api.rst:165
 msgid "registerAliases(alias|aliases, {languageName})"
 msgstr ""
 
-#: ../../../api.rst:160
+#: ../../../api.rst:167
 msgid ""
 "Adds new language alias or aliases to the library for the specified language "
 "name defined under ``languageName`` key."
 msgstr ""
 
-#: ../../../api.rst:162
+#: ../../../api.rst:169
 msgid ""
 "``alias|aliases``: a string or array with the name of alias being registered"
 msgstr ""
 
-#: ../../../api.rst:163
+#: ../../../api.rst:170
 msgid ""
 "``languageName``: the language name as specified by ``registerLanguage``."
 msgstr ""
 
-#: ../../../api.rst:167
+#: ../../../api.rst:174
 msgid "listLanguages"
 msgstr ""
 
-#: ../../../api.rst:169
+#: ../../../api.rst:176
 msgid "Returns the languages names list."
 msgstr ""
 
-#: ../../../api.rst:176
+#: ../../../api.rst:183
 msgid "getLanguage"
 msgstr ""
 
-#: ../../../api.rst:180
+#: ../../../api.rst:187
 msgid "getLanguage(name)"
 msgstr ""
 
-#: ../../../api.rst:182
+#: ../../../api.rst:189
 msgid "Looks up a language by name or alias."
 msgstr ""
 
-#: ../../../api.rst:184
+#: ../../../api.rst:191
 msgid "Returns the language object if found, ``undefined`` otherwise."
 msgstr ""
 
-#: ../../../api.rst:188 ../../../api.rst:192
+#: ../../../api.rst:195 ../../../api.rst:199
 msgid "versionString"
 msgstr ""
 
-#: ../../../api.rst:194
+#: ../../../api.rst:201
 msgid "Returns the full Highlight.js version as a string, ie: ``\"11.0.1\"``."
 msgstr ""
 
-#: ../../../api.rst:198
+#: ../../../api.rst:205
 msgid "safeMode"
 msgstr ""
 
-#: ../../../api.rst:202
+#: ../../../api.rst:209
 msgid "safeMode()"
 msgstr ""
 
-#: ../../../api.rst:204
+#: ../../../api.rst:211
 msgid ""
 "Enables safe mode. This is the default mode, providing the most reliable "
 "experience for production usage."
 msgstr ""
 
-#: ../../../api.rst:208
+#: ../../../api.rst:215
 msgid "debugMode"
 msgstr ""
 
-#: ../../../api.rst:212
+#: ../../../api.rst:219
 msgid "debugMode()"
 msgstr ""
 
-#: ../../../api.rst:214
+#: ../../../api.rst:221
 msgid "Enables *debug/development* mode."
 msgstr ""
 
-#: ../../../api.rst:218
+#: ../../../api.rst:225
 msgid ""
 "This mode purposely makes Highlight.js more fragile!  It should only be used "
 "for testing and local development (of languages or the library itself)."
 msgstr ""
 
-#: ../../../api.rst:220
+#: ../../../api.rst:227
 msgid ""
 "For example, if a new version suddenly had a serious bug (or breaking "
 "change) that affected only a single language:"
 msgstr ""
 
-#: ../../../api.rst:222
+#: ../../../api.rst:229
 msgid ""
 "**In Safe Mode** all other languages would continue to highlight just fine. "
 "The broken language would appear as a code block, but without any "
 "highlighting (as if it were plaintext)."
 msgstr ""
 
-#: ../../../api.rst:223
+#: ../../../api.rst:230
 msgid ""
 "**In Debug Mode** all highlighting would stop and a JavaScript error would "
 "be thrown."
 msgstr ""
 
-#: ../../../api.rst:226
+#: ../../../api.rst:233
 msgid "addPlugin"
 msgstr ""
 
-#: ../../../api.rst:230
+#: ../../../api.rst:237
 msgid "addPlugin(plugin)"
 msgstr ""
 
-#: ../../../api.rst:232
+#: ../../../api.rst:239
 msgid ""
 "Add a plugin to this instance of Highlight.js.  See the :doc:`plugin api </"
 "plugin-api>` for additional plugin information."
 msgstr ""
 
-#: ../../../api.rst:236
+#: ../../../api.rst:243
 msgid "removePlugin"
 msgstr ""
 
-#: ../../../api.rst:240
+#: ../../../api.rst:247
 msgid "removePlugin(plugin)"
 msgstr ""
 
-#: ../../../api.rst:242
+#: ../../../api.rst:249
 msgid ""
 "Remove the specified plugin from this instance.  ``plugin`` must be exactly "
 "the same object that was passed to ``addPlugin``."
 msgstr ""
 
-#: ../../../api.rst:246
+#: ../../../api.rst:253
 msgid "Deprecated API"
 msgstr ""
 
-#: ../../../api.rst:251
+#: ../../../api.rst:258
 msgid "This will be removed entirely in v12."
 msgstr ""
 
-#: ../../../api.rst:255
+#: ../../../api.rst:262
 msgid "highlight(languageName, code)"
 msgstr ""
 
-#: ../../../api.rst:258
+#: ../../../api.rst:265
 msgid "Please see the :ref:`newer API<newerapi>` shown above."
 msgstr ""
 
-#: ../../../api.rst:262
+#: ../../../api.rst:269
 msgid "highlightBlock"
 msgstr ""
 
-#: ../../../api.rst:264
+#: ../../../api.rst:271
 msgid "Please use ``highlightElement()`` instead."
 msgstr ""
 
-#: ../../../api.rst:268
+#: ../../../api.rst:275
 msgid "initHighlighting"
 msgstr ""
 
-#: ../../../api.rst:270 ../../../api.rst:277
+#: ../../../api.rst:277 ../../../api.rst:284
 msgid "Please use ``highlightAll()`` instead."
 msgstr ""
 
-#: ../../../api.rst:275
+#: ../../../api.rst:282
 msgid "initHighlightingOnLoad"
 msgstr ""
